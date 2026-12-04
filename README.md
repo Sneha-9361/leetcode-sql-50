@@ -6,9 +6,9 @@ Solutions, clean queries, and logic breakdowns for the **LeetCode Top SQL 50** s
 
 ## Progress Tracker
 
-![Progress](https://img.shields.io/badge/Progress-40%20%2F%2050%20Completed-brightgreen?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-41%20%2F%2050%20Completed-brightgreen?style=for-the-badge)
 
-- **Status:** 40 / 50 Solved (80%)
+- **Status:** 41 / 50 Solved (82%)
 - **Engine:** MySQL 8.0
 - **Focus:** Data Engineering & Analytics interview preparation
 
@@ -58,11 +58,9 @@ Solutions, clean queries, and logic breakdowns for the **LeetCode Top SQL 50** s
 | 626 | Exchange Seats | Medium | `CASE WHEN`, `LEAD()`, `LAG()` | `solutions/626.sql` |
 | 1341 | Movie Rating | Medium | `UNION ALL`, `ORDER BY`, `LIMIT 1` | `solutions/1341.sql` |
 | 1321 | Restaurant Growth | Medium | Window Functions (`SUM() OVER()`, `ROWS BETWEEN`) | `solutions/1321.sql` |
+| 602 | Friend Requests II: Who Has the Most Friends | Medium | `UNION ALL`, `GROUP BY`, `ORDER BY`, `LIMIT 1` | `solutions/602.sql` |
 
 ---
-
-
-
 
 ## Repository Structure
 
@@ -75,4 +73,5 @@ leetcode-sql-50/
     ├── 626_exchange_seats.sql
     ├── 1341_movie_rating.sql
     ├── 1321_restaurant_growth.sql
+    ├── 602_friend_requests_ii_who_has_the_most_friends.sql
     └── ...
