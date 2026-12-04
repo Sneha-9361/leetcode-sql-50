@@ -495,3 +495,14 @@ AND cu.visited_on <= c.visited_on
 where  c.visited_on>=(select date_add(min(visited_on),interval 6 day) from Customer)
 group by c.visited_on
 order by c.visited_on asc;
+
+
+
+# Write your MySQL query statement below
+select id,count(*) as num from (select accepter_id as id from 
+RequestAccepted id
+union all 
+SELECT requester_id AS id FROM RequestAccepted id) as t
+group by id
+order by num desc
+limit 1;
