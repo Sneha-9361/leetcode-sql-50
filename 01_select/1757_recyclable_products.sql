@@ -496,7 +496,9 @@ where  c.visited_on>=(select date_add(min(visited_on),interval 6 day) from Custo
 group by c.visited_on
 order by c.visited_on asc;
 
-
+problem:41
+problem: Friend Requests II: Who Has the Most Friends
+link:https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/description/?envType=study-plan-v2&envId=top-sql-50
 
 # Write your MySQL query statement below
 select id,count(*) as num from (select accepter_id as id from 
