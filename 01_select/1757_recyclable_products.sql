@@ -449,7 +449,7 @@ order by employee_id;
 
 
 problem:38
-problem: Exchange Seats
+problem:Exchange Seats
 link:https://leetcode.com/problems/exchange-seats/description/?envType=study-plan-v2&envId=top-sql-50
 
 # Write your MySQL query statement below 
