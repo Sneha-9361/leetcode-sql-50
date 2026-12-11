@@ -14,6 +14,7 @@ Solutions, clean queries, and logic breakdowns for the **LeetCode Top SQL 50** s
 
 ---
 
+
 ## Solved Problems Log
 
 | # | Problem Name | Difficulty | Key Concept | Solution |
