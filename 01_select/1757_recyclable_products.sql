@@ -485,7 +485,7 @@ limit 1)
 
 
 
-problem :40
+ problem :40
  problem:Restaurant Growth
 link:https://leetcode.com/problems/restaurant-growth/description/?envType=study-plan-v2&envId=top-sql-50
 select c.visited_on,sum(cu.amount) as amount,round(sum(cu.amount)/7,2) as average_amount from (select distinct visited_on from Customer) c 
